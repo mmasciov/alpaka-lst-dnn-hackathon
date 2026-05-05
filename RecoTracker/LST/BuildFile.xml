@@ -1,7 +1,7 @@
-
 <library file="plugins/LSTDNNTrackCandidateSelector.cc">
   <use name="FWCore/Framework"/>
   <use name="FWCore/ParameterSet"/>
-  <use name="RecoTracker/LSTCore"/>
+  <use name="DataFormats/Common"/>
   <use name="HeterogeneousCore/AlpakaInterface"/>
+  <use name="RecoTracker/LSTCore"/>
 </library>

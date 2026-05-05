@@ -1,6 +1,8 @@
 #ifndef RecoTracker_LSTCore_TCFeatureSoA_h
 #define RecoTracker_LSTCore_TCFeatureSoA_h
+
 #include <cstdint>
+
 struct TCFeatureSoA {
   float* pt;
   float* eta;
@@ -12,4 +14,5 @@ struct TCFeatureSoA {
   uint8_t* seedType;
   uint32_t size;
 };
+
 #endif
