@@ -1,0 +1,4 @@
+
+<library>
+  <use name="alpaka"/>
+</library>
